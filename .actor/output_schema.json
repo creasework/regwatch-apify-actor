@@ -1,0 +1,13 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "RegWatch Pricing & ToS Extraction Output",
+  "description": "Structured pricing tiers, plan headings, SHA-256 fingerprints, and cross-run price-change deltas for each extracted URL.",
+  "type": "object",
+  "properties": {
+    "dataset": {
+      "type": "string",
+      "title": "Extracted Pricing & Diff Records",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    }
+  }
+}

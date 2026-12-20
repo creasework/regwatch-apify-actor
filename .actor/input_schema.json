@@ -1,0 +1,35 @@
+{
+  "title": "RegWatch Pricing & ToS Extractor Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "urls": {
+      "title": "Target URLs",
+      "type": "array",
+      "description": "List of public competitor pricing, Terms of Service, privacy policy, or changelog URLs (max 100 per run).",
+      "editor": "stringList",
+      "prefill": ["https://example.com"]
+    },
+    "kind": {
+      "title": "Page Type",
+      "type": "string",
+      "description": "Categorize extracted pages for downstream workflows and alerts.",
+      "enum": ["pricing", "legal", "changelog", "general"],
+      "default": "pricing"
+    },
+    "previousSnapshotKv": {
+      "title": "Track Price Deltas Across Runs (Named KV Store)",
+      "type": "boolean",
+      "description": "When enabled, saves the latest SHA-256 hash and extracted prices in the 'regwatch-snapshots' Apify KV store so scheduled runs output changed=true and structured price_changes.",
+      "default": true
+    },
+    "apiKey": {
+      "title": "RegWatch API Key (optional, BYO to bypass PPE)",
+      "type": "string",
+      "description": "Optional rw_... key from your direct RegWatch subscription (Starter €29/mo, Pro €79/mo, Agency €199/mo). When omitted, a free key (15 extracts/mo) is auto-minted.",
+      "editor": "textfield",
+      "isSecret": true
+    }
+  },
+  "required": ["urls"]
+}

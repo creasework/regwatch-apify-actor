@@ -1,0 +1,14 @@
+{
+  "name": "regwatch-apify-actor",
+  "version": "1.0.0",
+  "description": "Competitor Pricing & Terms-of-Service Extractor + Diff Monitor powered by RegWatch (Creasework).",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "node src/main.js"
+  },
+  "dependencies": {
+    "apify": "^3.2.0"
+  },
+  "author": "Creasework <hello@creasework.com>",
+  "license": "MIT"
+}

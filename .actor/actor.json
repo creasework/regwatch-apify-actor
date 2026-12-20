@@ -1,0 +1,10 @@
+{
+  "actorSpecification": 1,
+  "name": "regwatch-pricing-diff",
+  "title": "Competitor Pricing & Terms-of-Service Extractor + Diff Monitor",
+  "description": "Extract structured pricing tiers (EUR/USD/GBP/CHF), clean copy, SHA-256 fingerprints, and price-change deltas ($29 -> $39/mo) from public competitor URLs via RegWatch (Creasework).",
+  "version": "1.0",
+  "input": "./input_schema.json",
+  "dockerfile": "../Dockerfile",
+  "readme": "../README.md"
+}

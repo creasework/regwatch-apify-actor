@@ -124,7 +124,7 @@ async function main() {
             ok: false,
             status: res.status,
             error: (data && data.error) || text.slice(0, 200),
-            upgrade_url: `${base}/buy/instant?pack=pro_monthly&ref=apify`,
+            upgrade_url: `${base}/pricing?ref=apify`,
             extracted_at: new Date().toISOString(),
           });
           continue;

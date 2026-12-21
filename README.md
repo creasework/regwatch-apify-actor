@@ -7,8 +7,8 @@ Built and operated by **[Creasework](https://creasework.com)** (`hello@creasewor
 ### Want Hourly / 15-Min Alerts + Independent RFC 3161 Proof (No Cron Setup)?
 Switch to turnkey **RegWatch** monitoring (Slack, Discord & HMAC-SHA256 webhooks — save **2 months free** on annual billing):
 
-- **Starter — €29/mo** (€290/yr): 10 tracked pages, daily checks, 500 API extracts/mo → [Start Starter](https://regwatch.creasework.com/buy/instant?pack=starter_monthly&ref=apify)
-- **Pro — €79/mo** (€790/yr, Recommended): 50 tracked pages, hourly checks, **RFC 3161 `freetsa.org` timestamp proofs\***, 3,000 API extracts/mo → [Start Pro](https://regwatch.creasework.com/buy/instant?pack=pro_monthly&ref=apify)
+- **Starter — €29/mo** (€290/yr): 10 tracked pages, daily checks, 500 API extracts/mo → [View Starter](https://regwatch.creasework.com/pricing?ref=apify)
+- **Pro — €79/mo** (€790/yr, Recommended): 50 tracked pages, hourly checks, **RFC 3161 `freetsa.org` timestamp proofs\***, 3,000 API extracts/mo → [View Pro](https://regwatch.creasework.com/pricing?ref=apify)
 - **Agency — €199/mo** (€1,990/yr): 250 tracked pages, 15-minute checks, RFC 3161 proofs (36-mo archive), 15,000 API extracts/mo → [All plans & 10s live demo](https://regwatch.creasework.com/pricing)
 
 > *\*Technical independent `freetsa.org` RFC 3161 timestamp over the SHA-256 fingerprint — not a notary, bailiff, or eIDAS-qualified timestamp. Processing runs on Creasework's dedicated server (OVHcloud Canada) with zero third-party LLM/AI API calls.*
@@ -41,3 +41,5 @@ When using the Actor without a BYO `apiKey`, Apify charges `page_extracted` stri
 
 ## Support
 Email: `hello@creasework.com` · Docs & OpenAPI 3.1: `https://regwatch.creasework.com/openapi.json`
+
+> **Founding Member rate:** 20% off first 3 months auto-applied at checkout via `FOUNDING20`.
